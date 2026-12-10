@@ -55,7 +55,7 @@ def test_wrapper_update(sparql_endpoint):
              "where { ?instance a/<http://www.w3.org/2000/01/rdf-schema#subClassOf> ?super }"
     sparql.setQuery(update)
     results = sparql.query()
-    assert results.info()['status'] == '200'
+    assert results.response.getcode() == 200
 
     query = "select (count(?person) as ?num) where { ?person a <http://example.com/Person> }"
     sparql.setQuery(query)

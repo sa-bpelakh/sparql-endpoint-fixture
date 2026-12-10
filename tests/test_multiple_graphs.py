@@ -42,7 +42,6 @@ def test_from_default(sparql_endpoint):
     assert results == expected
 
 
-@pytest.mark.skip(reason="Wait for https://github.com/RDFLib/rdflib/issues/811 to be fixed")
 def test_from_named(sparql_endpoint):
     repo_uri = 'https://my.rdfdb.com/repo/sparql'
     rdf_files = [{'http://example.com/graph/upper': 'tests/upper_ontology.ttl',
