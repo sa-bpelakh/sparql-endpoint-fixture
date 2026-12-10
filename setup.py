@@ -5,7 +5,7 @@ with open("README.md", "r") as fh:
 
 setuptools.setup(
     name="sparql_endpoint_fixture",
-    version="1.0.1",
+    version="2.0.0",
     author="Boris Pelakh",
     author_email="boris.pelakh@semanticarts.com",
     description="SPARQL Endpoint Fixture",
@@ -16,17 +16,21 @@ setuptools.setup(
     license="bsd-3-clause",
     platforms=["any"],
     install_requires=[
-        'rdflib>=6.2.0',
-        'SPARQLWrapper~=1.8.5',
-        'requests>=2.22.0',
+        'rdflib-maplib>=0.1.0',
+        'SPARQLWrapper>=2.0.0',
+        'requests>=2.30.0',
         'pytest>=7.0.0',
-        'httpretty~=1.1.3'
+        'responses>=0.25.0'
     ],
     classifiers=[
         "Development Status :: 5 - Production/Stable",
         "Programming Language :: Python",
         "Programming Language :: Python :: 3",
-        "Programming Language :: Python :: 3.9",
+        "Programming Language :: Python :: 3.10",
+        "Programming Language :: Python :: 3.11",
+        "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
         "License :: OSI Approved :: BSD License",
         "Topic :: Software Development :: Libraries :: Python Modules",
         "Operating System :: OS Independent",
@@ -36,5 +40,5 @@ setuptools.setup(
     },
     entry_points={
     },
-    python_requires='>=3.9',
+    python_requires='>=3.10',
 )
